@@ -1,0 +1,106 @@
+.dashboard-header {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+    color: var(--text-main);
+}
+
+.text-muted {
+    color: var(--text-muted);
+}
+
+.mt-8 {
+    margin-top: 2rem;
+}
+
+.mt-4 {
+    margin-top: 1rem;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.report-card {
+    padding: 2rem;
+}
+
+.report-card h3 {
+    color: var(--text-main);
+}
+
+.col-span-2 {
+    grid-column: span 2;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.flex {
+    display: flex;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.mb-2 {
+    margin-bottom: 0.5rem;
+}
+
+.progress-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    position: relative;
+}
+
+.progress-circle::after {
+    content: '';
+    width: 100px;
+    height: 100px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.percentage {
+    position: relative;
+    z-index: 1;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.progress-bar-bg {
+    height: 8px;
+    background: var(--border-color);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    transition: width 0.5s ease-out;
+}
+
+.bg-accent {
+    background: var(--accent);
+}
+
+.bg-primary {
+    background: var(--primary);
+}
+
+.bg-warning {
+    background: var(--warning);
+}
